@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDS-Tomek — Dokumentacja aplikacji</title>
+<style>
+:root{color-scheme:light;--navy:#172b4d;--blue:#356fc2;--ink:#243247;--muted:#66758a;--line:#e6ebf1;--bg:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.7 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:54px 22px 48px}header .wrap,main{max-width:900px;margin:auto}
+.brand{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;opacity:.75;font-weight:700}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.15;margin:15px 0 12px;letter-spacing:-1.3px}
+header p{max-width:650px;color:#d4deeb;margin:0;font-size:17px}
+main{padding:30px 20px 70px}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:25px 28px;margin:0 0 16px;box-shadow:0 3px 12px #172b4d08}
+h2{font-size:20px;margin:0 0 10px;color:var(--navy)}
+p{margin:8px 0;color:var(--muted)}
+ul{padding-left:22px;color:var(--muted);margin:8px 0}
+li{padding:3px 0}
+.badge{display:inline-block;background:#eef4fc;color:#315d99;border-radius:20px;padding:4px 10px;font-size:12px;font-weight:700}
+footer{text-align:center;color:#8b96a7;font-size:13px;padding:0 20px 35px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">Dokumentacja aplikacji</div>
+<h1>KDS-Tomek</h1>
+<p>Lokalne narzędzie wspierające obsługę sprzedaży prowadzonej przez firmę KDS-Tomek za pośrednictwem platformy Allegro.</p>
+</div></header>
+<main>
+<section><span class="badge">Wersja 0.1.0</span><h2>O aplikacji</h2>
+<p>KDS-Tomek jest aplikacją przeznaczoną do wewnętrznego użytku firmy KDS-Tomek. Jej celem jest uporządkowanie codziennej obsługi sprzedaży w jednym panelu.</p>
+<p>Aplikacja jest rozwijana etapami. Poszczególne funkcje są udostępniane po ich wdrożeniu i przetestowaniu.</p></section>
+<section><h2>Zakres funkcjonalny</h2>
+<ul><li>prezentowanie i porządkowanie zamówień Allegro,</li><li>przeglądanie komunikacji z kupującymi i obsługa wiadomości,</li><li>przegląd ofert i produktów,</li><li>podstawowe zestawienia sprzedaży i finansów,</li><li>powiadomienia o zdarzeniach wymagających uwagi.</li></ul>
+<p>Zakres dostępnych funkcji zależy od aktualnej wersji aplikacji oraz uprawnień przyznanych podczas łączenia konta.</p></section>
+<section><h2>Połączenie z Allegro</h2>
+<p>Jeżeli integracja jest włączona, aplikacja korzysta z oficjalnego API Allegro. Użytkownik autoryzuje dostęp za pośrednictwem mechanizmu OAuth udostępnianego przez Allegro. Aplikacja nie powinna prosić użytkownika o podanie hasła do konta Allegro.</p>
+<p>Dostęp do danych jest ograniczony zakresem uprawnień zaakceptowanych przez użytkownika i wymaganych przez wdrożone funkcje.</p></section>
+<section><h2>Przetwarzanie i bezpieczeństwo danych</h2>
+<p>Aplikacja jest przeznaczona do wewnętrznego użytku firmy KDS-Tomek. Dane pobrane z Allegro są wykorzystywane wyłącznie do obsługi funkcji aplikacji. Dostęp do danych i sposób ich przechowywania zależą od konfiguracji wdrożonej instancji aplikacji.</p>
+<p>Nie należy udostępniać osobom trzecim tokenów dostępowych, kluczy API ani innych danych uwierzytelniających. Dane uwierzytelniające nie powinny być publikowane w repozytorium dokumentacji.</p></section>
+<section><h2>Kontakt</h2>
+<p>W sprawach dotyczących aplikacji należy kontaktować się bezpośrednio z firmą KDS-Tomek za pośrednictwem jej zwyczajowych kanałów kontaktu.</p></section>
+</main>
+<footer>KDS-Tomek · Dokumentacja aplikacji · Wersja 0.1.0</footer>
+</body></html>
